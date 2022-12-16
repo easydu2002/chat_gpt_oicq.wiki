@@ -1,4 +1,4 @@
-# 欢迎！
+# QQ机器人使用Wiki
 
 欢迎使用基于热门[chatGPT](https://openai.com/blog/chatgpt/)语言模型的QQ机器人！
 

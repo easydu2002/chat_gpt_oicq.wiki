@@ -2,6 +2,8 @@
 
 欢迎使用基于热门[chatGPT](https://openai.com/blog/chatgpt/)语言模型的QQ机器人！
 
+![图片](https://user-images.githubusercontent.com/44737387/208211182-5f62908e-ebac-40df-98b2-2d004692b685.png)
+
 <br>
 
 本项目的优点

@@ -22,6 +22,8 @@
 
 ### 进阶内容
 
-[设定AI人格 以猫娘为案例](https://github.com/easydu2002/chat_gpt_oicq/wiki/%E8%AE%BE%E5%AE%9AAI%E4%BA%BA%E6%A0%BC---%E4%BB%A5%E7%8C%AB%E5%A8%98%E4%B8%BA%E6%A1%88%E4%BE%8B%E3%80%90chatGPT%E7%8C%AB%E5%A8%98%E3%80%91)：如何详细配置AI的人格，获得你想要的效果。
+[配置详解](https://github.com/easydu2002/chat_gpt_oicq/wiki/%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)：关于配置文件中一些参数的含义和细节影响，同时附带了一些设计心得。
 
-[配置详解](https://github.com/easydu2002/chat_gpt_oicq/wiki/%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3)：关于一些参数的含义和细节影响。
+[标记 (tokens) 相关问题](https://github.com/easydu2002/chat_gpt_oicq/wiki/%E6%A0%87%E8%AE%B0-(tokens)-%E7%9B%B8%E5%85%B3%E9%97%AE%E9%A2%98)：关于官方计费方式——标记（token）的一些经验和说明。
+
+[设定AI人格 以猫娘为案例](https://github.com/easydu2002/chat_gpt_oicq/wiki/%E8%AE%BE%E5%AE%9AAI%E4%BA%BA%E6%A0%BC---%E4%BB%A5%E7%8C%AB%E5%A8%98%E4%B8%BA%E6%A1%88%E4%BE%8B%E3%80%90chatGPT%E7%8C%AB%E5%A8%98%E3%80%91)：一个详细配置AI人格的案例，参照它稍作改变，也许可以获得你想要的效果。

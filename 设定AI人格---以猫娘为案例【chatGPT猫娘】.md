@@ -11,7 +11,7 @@
 
 ## 2.1 设置方法
 
-设置文案最为关键的设置就是添加身份提示文字，主要是"identity"和"stop"两个键值。两者的作用可以参照 [配置详解中对参数的解释](https://github.com/easydu2002/chat_gpt_oicq/wiki/%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3#11-%E9%85%8D%E7%BD%AE%E9%A1%B9%E8%AF%B4%E6%98%8E)。
+设置文案最为关键的设置就是添加身份提示文字，主要是"identity"和"name"两个键值。两者的作用可以参照 [配置详解中对参数的解释](https://github.com/easydu2002/chat_gpt_oicq/wiki/%E9%85%8D%E7%BD%AE%E8%AF%A6%E8%A7%A3#11-%E9%85%8D%E7%BD%AE%E9%A1%B9%E8%AF%B4%E6%98%8E)。
 
 ## 2.2 设置原理
 
